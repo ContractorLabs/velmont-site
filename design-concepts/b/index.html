@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Concept B: Midnight &amp; Gold (design preview)</title>
+<link rel="icon" href="/icon.png">
+<style>
+:root{--bg:#0E1320;--panel:#161D2F;--ink:#F4F1EA;--muted:#A9B1C1;--gold:#E3B04B;--gold-ink:#171205;--line:#27304A;
+--sans:"Avenir Next","Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+*{box-sizing:border-box}html,body{margin:0}body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}.wrap{max-width:1160px;margin:0 auto;padding:0 1.25rem}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;max-width:1160px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:600;letter-spacing:.22em;font-size:.95rem}
+.brand img{width:36px;height:36px;border-radius:8px}.nav{display:flex;gap:1.7rem;align-items:center;font-size:.92rem;color:var(--muted)}.nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--gold);color:var(--gold-ink);font-weight:700;padding:.9rem 1.5rem;border-radius:10px;text-decoration:none;min-height:48px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;align-items:center;padding-top:2.5rem;padding-bottom:3rem}
+.eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 1rem}
+h1{font-weight:300;font-size:clamp(2.3rem,5.2vw,4rem);line-height:1.08;letter-spacing:-.01em;margin:0 0 1.1rem}
+.lede{color:var(--muted);font-size:1.08rem;max-width:46ch;margin:0 0 1.7rem}.cta{display:flex;gap:.8rem;flex-wrap:wrap}.sub{margin:1.4rem 0 0;color:var(--muted);font-size:.93rem}
+.ph{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.7);aspect-ratio:4/3}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}.ph:after{content:"";position:absolute;inset:10px;border:1px solid rgba(227,176,75,.45);border-radius:12px;pointer-events:none}
+.trust{border-block:1px solid var(--line);color:var(--muted);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
+.trust .wrap{display:flex;gap:.6rem 2.2rem;flex-wrap:wrap;justify-content:center;padding:1.1rem 1.25rem}
+.work{padding:4.5rem 0 5rem}.work h2{font-weight:300;font-size:clamp(2rem,4.5vw,3rem);margin:.2rem 0 .6rem}
+.work p.s{color:var(--muted);max-width:60ch;margin:0 0 2rem}
+.rail{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 1.25rem 1rem;margin:0 -1.25rem;scrollbar-width:thin}
+.t{flex:0 0 min(78vw,380px);scroll-snap-align:start;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.t img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.t figcaption{padding:.9rem 1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;font-weight:500}.t span{color:var(--gold);font-size:.8rem;white-space:nowrap}
+.bar{display:none}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:1.6rem}.ph{order:-1;aspect-ratio:16/11;margin:0 -1.25rem;border-radius:0;border-inline:0}.nav a:not(.btn){display:none}
+.cta .btn{flex:1;text-align:center}.bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:9;padding:.6rem .9rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(14,19,32,.96);border-top:1px solid var(--line)}.bar .btn{display:block;text-align:center}body{padding-bottom:72px}}
+</style></head><body>
+<header class="hd"><a class="brand" href="/"><img src="/icon.png" width="36" height="36" alt="">VELMONT</a>
+<nav class="nav"><a href="/#services">Services</a><a href="/#why">Why Us</a><a href="/#area">Service Area</a><a href="/#about">About</a><a class="btn" href="/#contact" style="padding:.55rem 1rem;min-height:0">Free Estimate</a></nav></header>
+<section class="hero"><div class="wrap"><div><p class="eyebrow">Decks · Siding · Exteriors — Arlington, WA</p><h1>Exteriors built to last the Northwest.</h1>
+<p class="lede">Velmont Group builds and restores decks, siding, and exterior finishes across Snohomish County — clean work, clear quotes, and craftsmanship that holds up.</p>
+<div class="cta"><a class="btn" href="/#contact">Get a Free Estimate</a><a class="btn ghost" href="#work">See Our Work</a></div>
+<p class="sub">✓ Licensed, bonded &amp; insured in Washington</p></div>
+<div class="ph"><img src="/images/edmonds-composite-deck-3.webp" width="1500" height="850" alt="Edmonds composite deck with step lighting" fetchpriority="high"></div></div></section>
+<div class="trust"><div class="wrap"><span>Licensed</span><span>Bonded</span><span>Insured</span><span>WA Lic. #VELMOGL747QC</span><span>Free Estimates</span></div></div>
+<section class="work" id="work"><div class="wrap"><p class="eyebrow">Our work</p><h2>Recent projects.</h2>
+<p class="s">A look at the decks, siding, and exteriors we build around Skagit, Snohomish and North King County. Tap a project to flip through its photos.</p>
+<div class="rail">
+<figure class="t"><img src="/images/edmonds-composite-deck-1.webp" alt="Edmonds · Composite deck" loading="lazy"><figcaption>Edmonds · Composite deck<span>4 photos</span></figcaption></figure>
+<figure class="t"><img src="/images/monroe-deck-and-railing-1.webp" alt="Monroe · Deck and railing" loading="lazy"><figcaption>Monroe · Deck and railing<span>3 photos</span></figcaption></figure>
+<figure class="t"><img src="/images/stanwood-trim-and-soffit-1.webp" alt="Stanwood · Trim and soffit" loading="lazy"><figcaption>Stanwood · Trim and soffit<span>3 photos</span></figcaption></figure>
+<figure class="t"><img src="/images/everett-deck-and-fence-repair-1.webp" alt="Everett · Deck and fence repair" loading="lazy"><figcaption>Everett · Deck and fence repair<span>3 photos</span></figcaption></figure>
+<figure class="t"><img src="/images/mukilteo-dry-rot-repair-1.webp" alt="Mukilteo · Dry rot repair" loading="lazy"><figcaption>Mukilteo · Dry rot repair<span>4 photos</span></figcaption></figure>
+</div></div></section>
+<div class="bar"><a class="btn" href="/#contact">Get a Free Estimate</a></div>
+</body></html>

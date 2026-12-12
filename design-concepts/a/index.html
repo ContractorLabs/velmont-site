@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Concept A: Cedar &amp; Brass (design preview)</title>
+<link rel="icon" href="/icon.png">
+<style>
+:root{--bg:#F7F2EA;--card:#fff;--ink:#2A211B;--muted:#6B5F55;--gold:#D4A24A;--gold-ink:#20160E;--line:#E6DDCF;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}html,body{margin:0}body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}.wrap{max-width:1160px;margin:0 auto;padding:0 1.25rem}
+.hd{position:absolute;inset:0 0 auto 0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;max-width:1160px;margin:0 auto;color:#fff}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--serif);font-weight:700;letter-spacing:.14em;font-size:1.05rem}
+.brand img{width:38px;height:38px;border-radius:8px}.nav{display:flex;gap:1.6rem;align-items:center;font-size:.95rem}.nav a{text-decoration:none;opacity:.92}
+.btn{display:inline-block;background:var(--gold);color:var(--gold-ink);font-weight:700;padding:.95rem 1.6rem;border-radius:999px;text-decoration:none;min-height:48px}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;color:#fff;background:#1a130d}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,19,13,.86) 0%,rgba(26,19,13,.55) 45%,rgba(26,19,13,.1) 100%),linear-gradient(0deg,rgba(26,19,13,.7),transparent 40%)}
+.hero .in{position:relative;z-index:2;padding:7rem 1.25rem 3.2rem;max-width:1160px;margin:0 auto;width:100%}
+.eyebrow{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 1rem}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.05;margin:0 0 1rem;max-width:14ch}
+.lede{max-width:46ch;font-size:1.1rem;color:#F1E8DB;margin:0 0 1.6rem}.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.sub{margin:1.4rem 0 0;font-size:.95rem;color:#F1E8DB}
+.trust{background:var(--ink);color:#EADFCB;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.trust .wrap{display:flex;gap:.6rem 2rem;flex-wrap:wrap;justify-content:center;padding:1rem 1.25rem}
+.work{padding:4.5rem 0}.work h2{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4.5vw,3rem);margin:.2rem 0 .6rem}
+.work .eyebrow{color:#8F5E12}.work p.s{color:var(--muted);max-width:60ch;margin:0 0 2.2rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(6,1fr)}
+.t{position:relative;margin:0;border-radius:14px;overflow:hidden;background:#d9cfbf;aspect-ratio:4/3}
+.t:nth-child(1){grid-column:span 4;aspect-ratio:16/10}.t:nth-child(2){grid-column:span 2;aspect-ratio:auto}
+.t:nth-child(3),.t:nth-child(4),.t:nth-child(5){grid-column:span 2}
+.t img{width:100%;height:100%;object-fit:cover;display:block}
+.t figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1rem .9rem;color:#fff;font-weight:600;background:linear-gradient(0deg,rgba(26,19,13,.8),transparent)}
+.t .c{position:absolute;top:.7rem;right:.7rem;background:rgba(26,19,13,.7);color:#fff;font-size:.75rem;padding:.25rem .6rem;border-radius:999px}
+.bar{display:none}
+@media(max-width:760px){.nav a:not(.btn){display:none}.grid{grid-template-columns:1fr 1fr}.t:nth-child(n){grid-column:span 1;aspect-ratio:1/1}.t:nth-child(1){grid-column:span 2;aspect-ratio:4/3}
+.hero{min-height:88vh}.hero:after{background:linear-gradient(0deg,rgba(26,19,13,.92) 8%,rgba(26,19,13,.35) 70%)}.cta .btn{flex:1;text-align:center}
+.bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:9;padding:.6rem .9rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(247,242,234,.96);border-top:1px solid var(--line)}.bar .btn{display:block;text-align:center}body{padding-bottom:72px}}
+</style></head><body>
+<header class="hd"><a class="brand" href="/"><img src="/icon.png" width="38" height="38" alt="">VELMONT</a>
+<nav class="nav"><a href="/#services">Services</a><a href="/#why">Why Us</a><a href="/#area">Service Area</a><a href="/#about">About</a><a class="btn" href="/#contact" style="padding:.6rem 1.1rem;min-height:0">Free Estimate</a></nav></header>
+<section class="hero"><img src="/images/edmonds-composite-deck-2.webp" width="1500" height="842" alt="Edmonds composite deck with step lighting" fetchpriority="high">
+<div class="in"><p class="eyebrow">Decks · Siding · Exteriors — Arlington, WA</p><h1>Exteriors built to last the Northwest.</h1>
+<p class="lede">Velmont Group builds and restores decks, siding, and exterior finishes across Snohomish County — clean work, clear quotes, and craftsmanship that holds up.</p>
+<div class="cta"><a class="btn" href="/#contact">Get a Free Estimate</a><a class="btn ghost" href="#work">See Our Work</a></div>
+<p class="sub">✓ Licensed, bonded &amp; insured in Washington</p></div></section>
+<div class="trust"><div class="wrap"><span>Licensed</span><span>Bonded</span><span>Insured</span><span>WA Lic. #VELMOGL747QC</span><span>Free Estimates</span></div></div>
+<section class="work" id="work"><div class="wrap"><p class="eyebrow">Our work</p><h2>Recent projects.</h2>
+<p class="s">A look at the decks, siding, and exteriors we build around Skagit, Snohomish and North King County. Tap a project to flip through its photos.</p>
+<div class="grid">
+<figure class="t"><img src="/images/edmonds-composite-deck-1.webp" alt="Edmonds · Composite deck" loading="lazy"><span class="c">4 photos</span><figcaption>Edmonds · Composite deck</figcaption></figure>
+<figure class="t"><img src="/images/monroe-deck-and-railing-1.webp" alt="Monroe · Deck and railing" loading="lazy"><span class="c">3 photos</span><figcaption>Monroe · Deck and railing</figcaption></figure>
+<figure class="t"><img src="/images/stanwood-trim-and-soffit-1.webp" alt="Stanwood · Trim and soffit" loading="lazy"><span class="c">3 photos</span><figcaption>Stanwood · Trim and soffit</figcaption></figure>
+<figure class="t"><img src="/images/everett-deck-and-fence-repair-1.webp" alt="Everett · Deck and fence repair" loading="lazy"><span class="c">3 photos</span><figcaption>Everett · Deck and fence repair</figcaption></figure>
+<figure class="t"><img src="/images/mukilteo-dry-rot-repair-1.webp" alt="Mukilteo · Dry rot repair" loading="lazy"><span class="c">4 photos</span><figcaption>Mukilteo · Dry rot repair</figcaption></figure>
+</div></div></section>
+<div class="bar"><a class="btn" href="/#contact">Get a Free Estimate</a></div>
+</body></html>
